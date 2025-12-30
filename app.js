@@ -163,6 +163,7 @@ function renderMasterPelanggan(){
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
         <h3>Master Pelanggan</h3>
         <div>
+          <button class="btn primary" id="add-am-btn" style="margin-right:8px;">➕ Nama AM</button>
           <button class="btn ghost" id="add-kegiatan">➕ Tambah Kegiatan</button>
         </div>
     </div>
@@ -979,4 +980,5 @@ window.saveNewAM = saveNewAM;
     if(e.target.id==='modal-pic-cc') closePicCcManager();
     if(e.target.id==='modal-event-day') closeModalEventDay();
   });
+
 })(); // ✅ INI LANGSUNG DIJALANKAN SAAT LOAD
